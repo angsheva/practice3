@@ -1,0 +1,6 @@
+flask-cors==6.0.1
+mlflow==3.6.0
+mlflow-skinny==3.6.0
+mlflow-tracing==3.6.0
+pandas==2.3.3
+scikit-learn==1.7.2
