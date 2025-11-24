@@ -1,0 +1,27 @@
+app:
+  name: iris-classifier
+  port: 5000
+  image:
+    repository: derbisheva/iris-classifier
+    tag: latest
+    pullPolicy: IfNotPresent
+
+deployment:
+  replicas: 2  
+  restartPolicy: Always
+
+service:
+  type: ClusterIP  
+  port: 5000
+
+resources:
+  requests:
+    memory: "256Mi"
+    cpu: "250m"
+  limits:
+    memory: "512Mi"
+    cpu: "500m"
+
+mlflow:
+  enabled: false
+  trackingUri: "http://mlflow-server:5000"
